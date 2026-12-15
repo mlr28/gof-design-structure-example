@@ -2,7 +2,6 @@ package com.gof.design.creational.abstractFactory;
 
 import com.gof.design.creational.abstractFactory.snack.Snack;
 import com.gof.design.creational.abstractFactory.snackFactory.SnackFactory;
-import lombok.SneakyThrows;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
@@ -13,9 +12,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class AbstractFactoryDesignApplication {
 
-
-    @SneakyThrows
-    public static void main(String[] args)  {
+    public static void main(String[] args) throws Exception {
         // Snacks : pizza, burger
 
         final String snackFactoryType = "pizza";
